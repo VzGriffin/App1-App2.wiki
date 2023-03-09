@@ -8,7 +8,7 @@ I have Now completed App 1 with Refactoring making the code easier to read. With
 https://github.com/VzGriffin/App1-App2/blob/master/ConsoleAppProject/Images/APP%201%20Test.PNG
 
 This is the Plan I have for My second app and how it will turn out within the terminal. 
-
+https://github.com/VzGriffin/App1-App2/blob/master/ConsoleAppProject/Images/App%202%20Plan.PNG
 
 I Have started doing APP 2 the BMI Calculator but have run into a problem early on for some reason my code in my programs file "CalculateIndex" was not being recognized in my BMI file.
 
