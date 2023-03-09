@@ -5,3 +5,10 @@ I have Now completed App 1 with Refactoring making the code easier to read. With
 https://github.com/VzGriffin/App1-App2/blob/master/ConsoleAppProject/Images/APP%201%20Test.PNG
 
 I Have started doing APP 2 the BMI Calculator but have run into a problem early on for some reason my code in my programs file "CalculateIndex" was not being recognized in my BMI file.
+
+I have managed to Fix my previous issue It would seem an error had occurred and simply closing Visual studio and re opening it has fixed the problem.
+
+I have Completed the BMI calculator and added the Option to choose between Distance converter and BMI calculator (Screenshots bellow)
+https://github.com/VzGriffin/App1-App2/blob/master/ConsoleAppProject/Images/App%202%20Test.PNG
+https://github.com/VzGriffin/App1-App2/blob/master/ConsoleAppProject/Images/App%201%20and%202%20Choicese.PNG
+
