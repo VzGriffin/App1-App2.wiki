@@ -19,6 +19,7 @@ https://github.com/VzGriffin/App1-App2/blob/master/ConsoleAppProject/Images/App%
 https://github.com/VzGriffin/App1-App2/blob/master/ConsoleAppProject/Images/App%201%20and%202%20Choicese.PNG
 
 App 3
+
 I have created a Use Case Diagram to illastrat app 3 
 https://github.com/VzGriffin/App1-App2/blob/master/ConsoleAppProject/Images/Use%20Case%20Diagram.PNG
 
