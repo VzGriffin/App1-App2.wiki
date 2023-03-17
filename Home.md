@@ -23,5 +23,5 @@ App 3
 I have created a Use Case Diagram to illastrat app 3 
 https://github.com/VzGriffin/App1-App2/blob/master/ConsoleAppProject/Images/Use%20Case%20Diagram.PNG
 
-
+Unfortuantly i was unable to compleat app 3 as i ran out of time i will be completing this app while also doing app 4 
 
